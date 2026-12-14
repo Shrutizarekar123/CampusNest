@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CampusNest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="flatmates.html">Flatmates</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="auth-page">
+            <div class="auth-container">
+                <div class="auth-left">
+                    <h2>Join <span>CampusNest</span></h2>
+                    <p>Be a part of our growing student community! Find accommodation, flatmates and more.</p>
+                    <div class="auth-illustration">👩‍🎓</div>
+                </div>
+                <div class="auth-right">
+                    <h3>Create Your Account</h3>
+                    <p class="subtitle">Get started in just a few clicks</p>
+                    <form id="registerForm" novalidate>
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="full_name" placeholder="Enter your full name">
+                            <div class="error-message" id="fullNameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="password" name="password" placeholder="Create a password">
+                                <button type="button" class="toggle-password">👁️</button>
+                            </div>
+                            <div class="error-message" id="passwordError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="college">College Name</label>
+                            <input type="text" id="college" name="college" placeholder="Enter your college name">
+                            <div class="error-message" id="collegeError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="branch">Branch</label>
+                            <select id="branch" name="branch">
+                                <option value="">Select Branch</option>
+                                <option value="Computer Science">Computer Science</option>
+                                <option value="Information Technology">Information Technology</option>
+                                <option value="Mechanical Engineering">Mechanical Engineering</option>
+                                <option value="Electronics">Electronics</option>
+                                <option value="Civil Engineering">Civil Engineering</option>
+                                <option value="Business Administration">Business Administration</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <div class="error-message" id="branchError"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-lg">Register</button>
+                    </form>
+                    <div class="divider">or</div>
+                    <button type="button" class="btn-google"><span>G</span> Continue with Google</button>
+                    <p class="auth-footer">Already have an account? <a href="login.html">Login</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+                <p>Find your perfect stay near campus. Accommodation, flatmates and more – all in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="accommodation.html">Find Accommodation</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="flatmates.html">Find Flatmates</a>
+                <a href="register.html">Register</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CampusNest. All rights reserved. Built for students.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

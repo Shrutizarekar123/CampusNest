@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Flatmates | CampusNest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="flatmates.html" class="active">Flatmates</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <div class="page-header">
+            <h1>👥 Find Your Perfect Flatmate</h1>
+            <p>Connect with compatible students near your campus</p>
+        </div>
+
+        <div class="search-bar-section">
+            <div class="search-bar">
+                <input type="text" placeholder="Search by college or location..." id="flatmateSearch">
+                <select id="collegeFilter">
+                    <option value="">Any College</option>
+                    <option value="Pune University">Pune University</option>
+                    <option value="COEP">COEP</option>
+                    <option value="Symbiosis">Symbiosis</option>
+                    <option value="MIT Pune">MIT Pune</option>
+                </select>
+                <select id="genderFilter">
+                    <option value="">Any Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+                <select id="budgetFilter">
+                    <option value="">Any Budget</option>
+                    <option value="5000">Under ₹5,000</option>
+                    <option value="8000">Under ₹8,000</option>
+                    <option value="10000">Under ₹10,000</option>
+                </select>
+                <button class="btn btn-primary">Search</button>
+            </div>
+        </div>
+
+        <div class="listing-layout">
+            <aside class="filters-sidebar">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                    <h4>Gender Preference</h4>
+                    <label class="filter-option"><input type="checkbox" value="Male"> Male</label>
+                    <label class="filter-option"><input type="checkbox" value="Female"> Female</label>
+                </div>
+                <div class="filter-group">
+                    <h4>Budget Range</h4>
+                    <input type="range" class="budget-range" min="3000" max="15000" value="9000" step="500">
+                    <div class="budget-labels"><span>₹3k</span><span>₹15k</span></div>
+                </div>
+                <div class="filter-group">
+                    <h4>Lifestyle Preferences</h4>
+                    <label class="filter-option"><input type="checkbox"> Early Riser</label>
+                    <label class="filter-option"><input type="checkbox"> Night Owl</label>
+                    <label class="filter-option"><input type="checkbox"> Non-Smoker</label>
+                    <label class="filter-option"><input type="checkbox"> Pet Friendly</label>
+                    <label class="filter-option"><input type="checkbox"> Quiet</label>
+                </div>
+                <button class="btn btn-primary btn-full">Apply Filters</button>
+            </aside>
+
+            <div class="listings-content">
+                <div class="listings-header">
+                    <p>Showing 4 students</p>
+                    <select class="sort-select">
+                        <option>Sort by: Recommended</option>
+                        <option>Budget: Low to High</option>
+                        <option>Recently Active</option>
+                    </select>
+                </div>
+
+                <div class="flatmates-grid">
+                    <div class="flatmate-card">
+                        <div class="flatmate-avatar">👩</div>
+                        <div class="flatmate-info">
+                            <h3>Priya Sharma</h3>
+                            <p class="flatmate-meta">🎓 Pune University · Computer Science</p>
+                            <p class="flatmate-meta">📍 Preferred: Kothrud</p>
+                            <p class="flatmate-intro">Looking for a clean and quiet flatmate. I am focused on studies and prefer early mornings.</p>
+                            <p class="flatmate-budget">Budget: ₹8000/month</p>
+                            <button class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div class="flatmate-card">
+                        <div class="flatmate-avatar">👨</div>
+                        <div class="flatmate-info">
+                            <h3>Rahul Deshmukh</h3>
+                            <p class="flatmate-meta">🎓 COEP · Mechanical Engineering</p>
+                            <p class="flatmate-meta">📍 Preferred: Shivajinagar</p>
+                            <p class="flatmate-intro">Friendly and easy-going. Love cooking and weekend movie nights. Non-smoker.</p>
+                            <p class="flatmate-budget">Budget: ₹7000/month</p>
+                            <button class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div class="flatmate-card">
+                        <div class="flatmate-avatar">👩</div>
+                        <div class="flatmate-info">
+                            <h3>Ananya Patel</h3>
+                            <p class="flatmate-meta">🎓 Symbiosis · Business Administration</p>
+                            <p class="flatmate-meta">📍 Preferred: Viman Nagar</p>
+                            <p class="flatmate-intro">Creative person who enjoys art and music. Looking for a respectful and hygienic roommate.</p>
+                            <p class="flatmate-budget">Budget: ₹9000/month</p>
+                            <button class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                    <div class="flatmate-card">
+                        <div class="flatmate-avatar">👨</div>
+                        <div class="flatmate-info">
+                            <h3>Arjun Mehta</h3>
+                            <p class="flatmate-meta">🎓 MIT Pune · Information Technology</p>
+                            <p class="flatmate-meta">📍 Preferred: Baner</p>
+                            <p class="flatmate-intro">Tech enthusiast and fitness lover. Prefer a roommate who values privacy and cleanliness.</p>
+                            <p class="flatmate-budget">Budget: ₹8500/month</p>
+                            <button class="btn btn-primary">Connect</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+                <p>Find your perfect stay near campus. Accommodation, flatmates and more – all in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="accommodation.html">Find Accommodation</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="flatmates.html">Find Flatmates</a>
+                <a href="register.html">Register</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CampusNest. All rights reserved. Built for students.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

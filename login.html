@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CampusNest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="flatmates.html">Flatmates</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="auth-page">
+            <div class="auth-container">
+                <div class="auth-left">
+                    <h2>Welcome Back!</h2>
+                    <p>Login to continue your CampusNest journey and find the perfect stay near campus.</p>
+                    <div class="auth-illustration">👨‍🎓</div>
+                </div>
+                <div class="auth-right">
+                    <h3>Login to Your Account</h3>
+                    <p class="subtitle">Please enter your details</p>
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label for="loginEmail">Email Address</label>
+                            <input type="email" id="loginEmail" name="email" placeholder="Enter your email">
+                            <div class="error-message" id="loginEmailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="loginPassword" name="password" placeholder="Enter your password">
+                                <button type="button" class="toggle-password">👁️</button>
+                            </div>
+                            <div class="error-message" id="loginPasswordError"></div>
+                        </div>
+                        <div class="form-options">
+                            <label><input type="checkbox" name="remember_me"> Remember Me</label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-lg">Login</button>
+                    </form>
+                    <div class="divider">or</div>
+                    <button type="button" class="btn-google"><span>G</span> Continue with Google</button>
+                    <p class="auth-footer">Don't have an account? <a href="register.html">Register</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+                <p>Find your perfect stay near campus. Accommodation, flatmates and more – all in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="accommodation.html">Find Accommodation</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="flatmates.html">Find Flatmates</a>
+                <a href="register.html">Register</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CampusNest. All rights reserved. Built for students.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | CampusNest – Student Accommodation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="flatmates.html">Flatmates</a></li>
+                <li><a href="marketplace.html">Marketplace</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Find Your <span>Perfect</span> Stay Near Campus</h1>
+                <p>Accommodation, Flatmates and More – All in One Place! Discover verified PGs, flats, hostels and connect with fellow students.</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="Search for PG, Rent, or Flatmates..." id="heroSearch">
+                    <button class="btn btn-primary" onclick="window.location.href='accommodation.html'">Search</button>
+                </div>
+                <div class="trust-badges">
+                    <div class="trust-badge">✓ Verified Listings</div>
+                    <div class="trust-badge">🛡️ Safe & Trusted</div>
+                    <div class="trust-badge">👥 Student Community</div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">🏢</div>
+            </div>
+        </section>
+
+        <!-- Explore Our Services -->
+        <section class="services">
+            <h2 class="section-title">Explore Our Services</h2>
+            <div class="services-grid">
+                <a href="accommodation.html" class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Find Accommodation</h3>
+                    <p>Discover the best PGs & Flats near your college</p>
+                </a>
+                <a href="flatmates.html" class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3>Find Flatmates</h3>
+                    <p>Connect with like-minded students</p>
+                </a>
+                <a href="marketplace.html" class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3>Student Marketplace</h3>
+                    <p>Buy & Sell essentials with ease</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">CampusNest</span>
+                <p>Find your perfect stay near campus. Accommodation, flatmates and more – all in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="accommodation.html">Find Accommodation</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="flatmates.html">Find Flatmates</a>
+                <a href="register.html">Register</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CampusNest. All rights reserved. Built for students.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
